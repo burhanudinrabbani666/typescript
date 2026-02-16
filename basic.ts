@@ -1,4 +1,1 @@
-let userName: string;
-
-userName = "Bani"; // ✅
-userName = 12; // ❎
+let userAge = 40;
